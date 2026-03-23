@@ -5,6 +5,9 @@ c67ad2a	2.695369	26.9	discard	lower weight decay to 0.1
 4161af3	2.533728	26.9	keep	increase matrix LR to 0.04
 5efc7aa	1.807902	20.7	keep	reduce depth from 8 to 4
 9d89454	2.070924	10.8	keep	baseline (M5 MacBook Pro 24GB)
-cb74688	2.211858	20.8	discard	increase device batch size to 32
+cb74688	2.52132f0	2.018122	8.4	discard	long anneal
+756334a	1.894842	8.4	keep	all short window pattern SSSS
+c339fad	1.968027	8.4	discard	increase matrix lr to 0.06
+27ab5fd	1.959456	8.4	discard	lower scalar lr to 0.2
 22adb44	2.063566	10.7	keep	change MLP activation to SiLU
 fca8e4f	1.994228	8.9	keep	remove logit cap
