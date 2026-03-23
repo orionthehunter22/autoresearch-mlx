@@ -1,14 +1,20 @@
-commit	val_bpb	memory_gb	status	description
-383abb4	2.667000	26.9	keep	baseline (AdamW, default config)
-c67ad2a	2.695369	26.9	discard	lower weight decay to 0.1
-909dd59	2.588904	26.9	keep	halve total batch size to 2^16
-a094486	failed	-	discard	crash_total_batch_size_limit
-4161af3	2.533728	26.9	keep	increase matrix LR to 0.04
-5efc7aa	1.807902	20.7	keep	reduce depth from 8 to 4
-9d89454	2.070924	10.8	keep	baseline (M5 MacBook Pro 24GB)
-cb74688	2.52132f0	2.018122	8.4	discard	long anneal
-756334a	1.894842	8.4	keep	all short window pattern SSSS
-c339fad	1.968027	8.4	discard	increase matrix lr to 0.06
-27ab5fd	1.959456	8.4	discard	lower scalar lr to 0.2
-22adb44	2.063566	10.7	keep	change MLP activation to SiLU
-fca8e4f	1.994228	8.9	keep	remove logit cap
+commit	val_bpb	memory_gb	status	description	training_seconds	total_seconds	peak_vram_mb	mfu_percent	total_tokens_M	num_steps	num_params_M	depth
+383abb4	2.667000	26.9	keep	baseline (AdamW, default config)	-	-	-	-	-	-	-	-
+c67ad2a	2.695369	26.9	discard	lower weight decay to 0.1	-	-	-	-	-	-	-	-
+909dd59	2.588904	26.9	keep	halve total batch size to 2^16	-	-	-	-	-	-	-	-
+4161af3	2.533728	26.9	keep	increase matrix LR to 0.04	-	-	-	-	-	-	-	-
+5efc7aa	1.807902	20.7	keep	reduce depth from 8 to 4	-	-	-	-	-	-	-	-
+9d89454	2.070924	10.8	keep	baseline (M5 MacBook Pro 24GB)	-	-	-	-	-	-	-	-
+cb74688	2.211858	20.8	discard	increase device batch size to 32	-	-	-	-	-	-	-	-
+22adb44	2.063566	10.7	keep	change MLP activation to SiLU	-	-	-	-	-	-	-	-
+fca8e4f	1.994228	8.9	keep	remove logit cap	-	-	-	-	-	-	-	-
+8a9cb02	1.914345	8.4	keep	reduce MLP hidden to 3x config.n_embd	-	-	-	-	-	-	-	-
+c26957b	2.255489	15.2	discard	increase depth to 6	-	-	-	-	-	-	-	-
+52132f0	2.018122	8.4	discard	long anneal	-	-	-	-	-	-	-	-
+756334a	1.894842	8.4	keep	all short window pattern SSSS	300.7	316.9	8648.0	0.00	10.6	162	11.0	4
+c339fad	1.968027	8.4	discard	increase matrix lr to 0.06	300.5	317.2	8648.0	0.00	10.7	163	11.0	4
+27ab5fd	1.959456	8.4	discard	lower scalar lr to 0.2	301.7	318.9	8648.0	0.00	10.7	164	11.0	4
+61c314e	1.703408	8.4	keep	halve total batch size to 2^15	300.4	316.4	8627.0	0.00	10.6	322	11.0	4
+a094486	failed	-	discard	halve total batch size to 2^14 (crash)	-	-	-	-	-	-	-	-
+be45f31	1.500405	6.3	keep	decrease aspect ratio to 32	300.4	307.7	6498.5	0.00	20.7	633	4.8	4
+8f6e5dd	1.597772	6.3	discard	decrease aspect ratio to 16	300.3	307.6	6498.5	0.00	20.6	629	4.8	4
