@@ -7,3 +7,4 @@ c67ad2a	2.695369	26.9	discard	lower weight decay to 0.1
 9d89454	2.070924	10.8	keep	baseline (M5 MacBook Pro 24GB)
 cb74688	2.211858	20.8	discard	increase device batch size to 32
 22adb44	2.063566	10.7	keep	change MLP activation to SiLU
+fca8e4f	1.994228	8.9	keep	remove logit cap
